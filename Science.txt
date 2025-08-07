@@ -1,0 +1,11 @@
+<! Doctype html>
+<html>
+<head>
+<title>Physics</title>
+</head>
+<body>
+<h1>Equilibrium</h1>
+<p> It is the state of a body while at rest</p>
+</body>
+</html>
+</! Doctype html>
